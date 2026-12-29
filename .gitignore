@@ -1,3 +1,7 @@
 /target
 /tests/fixtures/
 /.superpowers/
+
+/build/
+*.obj
+/osu-tablet-optimizer.exe
