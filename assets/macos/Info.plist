@@ -7,7 +7,7 @@
   <key>CFBundleDisplayName</key>
   <string>osu! Tablet Optimizer</string>
   <key>CFBundleIdentifier</key>
-  <string>io.github.mindus1.osu-tablet-optimizer</string>
+  <string>io.github.tovaorin.osu-tablet-optimizer</string>
   <key>CFBundleExecutable</key>
   <string>osu-tablet-optimizer</string>
   <key>CFBundleIconFile</key>
