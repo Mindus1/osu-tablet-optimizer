@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mindus1/osu-tablet-optimizer/releases/latest"><img src="https://img.shields.io/badge/download-latest%20release-ff66ab?style=flat-square&labelColor=211b25" alt="Download the latest release"></a>
+  <a href="https://github.com/Tovaorin/osu-tablet-optimizer/releases/latest"><img src="https://img.shields.io/badge/download-latest%20release-ff66ab?style=flat-square&labelColor=211b25" alt="Download the latest release"></a>
   <img src="https://img.shields.io/badge/osu!-stable%20%2B%20lazer-66ccff?style=flat-square&labelColor=211b25" alt="osu!stable and osu!lazer">
   <img src="https://img.shields.io/badge/OpenTabletDriver-0.6-b3d944?style=flat-square&labelColor=211b25" alt="OpenTabletDriver 0.6">
   <img src="https://img.shields.io/badge/runs%20on-Windows%20%7C%20Linux%20%7C%20macOS%20(Apple%20silicon)-ffcc22?style=flat-square&labelColor=211b25" alt="Windows, Linux and macOS on Apple silicon">
@@ -71,7 +71,7 @@ The 90% ranges come from resampling whole replays 200 times, because aim shifts 
 
 ## Download
 
-Each [release](https://github.com/Mindus1/osu-tablet-optimizer/releases) has a build for each platform:
+Each [release](https://github.com/Tovaorin/osu-tablet-optimizer/releases) has a build for each platform:
 
 | Platform | File | To start |
 |---|---|---|
@@ -156,7 +156,7 @@ cargo run --release
 
 ## Contributing
 
-Bug reports and ideas are welcome as [issues](https://github.com/Mindus1/osu-tablet-optimizer/issues/new/choose). Pull requests go to the `dev` branch.
+Bug reports and ideas are welcome as [issues](https://github.com/Tovaorin/osu-tablet-optimizer/issues/new/choose). Pull requests go to the `dev` branch.
 
 ## Credits
 

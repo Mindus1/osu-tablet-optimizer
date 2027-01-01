@@ -34,7 +34,7 @@ cargo run --example update_tablets -- <OTD checkout>   # refresh src/core/tablet
 
 ## Git workflow
 
-Public repo `Mindus1/osu-tablet-optimizer`. `main` = releases only, `dev` = integration, `feature/<kebab-name>` branched from `dev`.
+Public repo `Tovaorin/osu-tablet-optimizer`. `main` = releases only, `dev` = integration, `feature/<kebab-name>` branched from `dev`.
 Rulesets: `main` and `dev` take changes only through PRs that pass CI (`main` merge commits, `dev` squash), and can't be force-pushed or deleted. Published releases are immutable.
 Commits: Conventional Commits (`feat:`, `fix:`, `refactor:`, `test:`, `docs:`, `chore:`, `ci:`).
 
